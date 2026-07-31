@@ -1,0 +1,89 @@
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Frontend Task 11</title>
+</head>
+
+<body>
+
+    <h1>Web Frontend - JavaScript Image Hover</h1>
+
+    <div id="imageArea">
+
+        <img
+            id="myImage"
+            src="https://picsum.photos/id/237/500/300"
+            alt="Dog Image"
+            width="500"
+            height="300"
+        >
+
+    </div>
+
+    <script>
+        const imageArea = document.getElementById("imageArea");
+        const image = document.getElementById("myImage");
+
+        imageArea.addEventListener("mouseenter", function () {
+            image.style.visibility = "hidden";
+        });
+
+        imageArea.addEventListener("mouseleave", function () {
+            image.style.visibility = "visible";
+        });
+    </script>
+
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Frontend Task 11</title>
+</head>
+
+<body>
+
+    <h1>Web Frontend - JavaScript Image Hover</h1>
+
+    <div id="imageArea">
+        <img
+            id="myImage"
+            src="https://picsum.photos/id/237/500/300"
+            alt="Dog Image"
+            width="500"
+            height="300"
+        >
+    </div>
+
+    <script>
+        const imageArea = document.getElementById("imageArea");
+        const image = document.getElementById("myImage");
+
+        // Create a fixed hover area using JavaScript
+        imageArea.style.width = "500px";
+        imageArea.style.height = "300px";
+
+        // Mouse enters the area
+        imageArea.addEventListener("mouseenter", function () {
+            image.style.visibility = "hidden";
+        });
+
+        // Mouse leaves the area in any direction
+        imageArea.addEventListener("mouseleave", function () {
+            image.style.visibility = "visible";
+        });
+    </script>
+
+</body>
+
+</html>
